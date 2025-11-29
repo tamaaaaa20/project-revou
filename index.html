@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List UI</title>
+    <link rel="stylesheet" href="css/style.css">\
+</head>
+<body>
+    <div class="container">
+        <h2>Todo List</h2>
+
+        <div class="input-group">
+            <input type="text" placeholder="Add a todo ...">
+            <input type="date">
+            <button class="add">+</button>
+        </div>
+
+        <div class="controls">
+            <button class="filter">FILTER</button>
+            <button class="delete">DELETE ALL</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>TASK</th>
+                    <th>DUE DATE</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="4" class="empty">No task found</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
